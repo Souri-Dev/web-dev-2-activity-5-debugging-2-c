@@ -1,0 +1,54 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Congratulations Dashboard Section A
+{% endblock %}
+
+{% block body %}
+	<div class="dashboard-wrapper">
+		<div class="dashboard-card">
+			<h1>🎉 Congratulations! 🎉</h1>
+			<h2>Web Development 2 Student Section A</h2>
+
+			<p class="lead">
+				You have fixed all the bugs in your application!
+			</p>
+
+			<div class="badge">
+				✅ All bugs are fixed
+			</div>
+
+			<p class="footer-text">
+				Welcome to your web development 2 dashboard.
+			</p>
+		</div>
+	</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+
+function launchConfetti() {
+confetti({
+particleCount: 4,
+angle: 60,
+spread: 55,
+origin: {
+x: 0
+}
+});
+
+confetti({
+particleCount: 4,
+angle: 120,
+spread: 55,
+origin: {
+x: 1
+}
+});
+}
+
+setInterval(launchConfetti, 250);
+
+});
+	</script>
+{% endblock %}
